@@ -1,4 +1,4 @@
-FROM node:24-alpine AS build
+FROM node:26-alpine AS build
 RUN apk add --no-cache openjdk21-jre-headless
 WORKDIR /app
 COPY package*.json openapitools.json ./
