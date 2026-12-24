@@ -13,5 +13,5 @@ export class StatCard {
   readonly label = input.required<string>();
   readonly value = input.required<string>();
   readonly sub = input<string>();
-  readonly tone = input<StatCardTone>('neutral');
+  readonly tone = input<StatCardTone | undefined>('neutral');
 }
