@@ -17,7 +17,7 @@ interface PeriodOption extends SegmentItem {
   readonly period: Period;
 }
 
-const OPTIONS: readonly PeriodOption[] = [
+const OPTIONS: PeriodOption[] = [
   { id: '7', text: '1W', period: { kind: 'trailing-days', days: 7 } },
   { id: '30', text: '1M', period: { kind: 'trailing-days', days: 30 } },
   { id: '90', text: '3M', period: { kind: 'trailing-days', days: 90 } },

@@ -7,7 +7,7 @@ interface BenchmarkOption {
   readonly text: string;
 }
 
-const OPTIONS: readonly BenchmarkOption[] = [
+const OPTIONS: BenchmarkOption[] = [
   { id: 'msci', text: 'MSCI World (~10% p.a.)' },
   { id: 'sp500', text: 'S&P 500 (~11% p.a.)' },
   { id: 'omxc25', text: 'OMXC25 (~8% p.a.)' },
